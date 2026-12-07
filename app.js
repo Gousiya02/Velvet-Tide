@@ -61,8 +61,6 @@
   const formShoreSelect = document.querySelector('#planner-shore');
   const carousel = document.querySelector('#shore-carousel');
   const track = document.querySelector('#shore-track');
-  const prevBtn = document.querySelector('#shore-prev');
-  const nextBtn = document.querySelector('#shore-next');
 
   let carouselDragged = false;
   let activeCardEl = null;
@@ -116,6 +114,9 @@
     let dragging = false;
     let startX = 0;
     let startOffset = 0;
+    let lastMoveX = 0;
+    let lastMoveAt = 0;
+    let velocity = 0;
 
     const wrapOffset = (val) => {
       const half = track.scrollWidth / 2;
@@ -140,6 +141,10 @@
         } else {
           offset += shift * 0.16;
         }
+      } else if (!dragging && Math.abs(velocity) > 0.02) {
+        offset += velocity * (dt * 1000);
+        velocity *= Math.pow(0.92, dt * 60);
+        if (Math.abs(velocity) <= 0.02) velocity = 0;
       } else if (!reducedMotion.matches && !paused && now > pauseUntil && !dragging && !document.hidden) {
         offset -= 34 * dt;
       }
@@ -164,49 +169,42 @@
 
     carousel.addEventListener('pointerdown', (e) => {
       if (e.target.closest('a')) return;
+      if (e.pointerType === 'mouse' && e.button !== 0) return;
       dragging = true;
       carouselDragged = false;
       centeringUntil = 0;
+      velocity = 0;
       startX = e.clientX;
+      lastMoveX = e.clientX;
+      lastMoveAt = performance.now();
       startOffset = offset;
+      carousel.classList.add('is-dragging');
     });
 
     addEventListener('pointermove', (e) => {
       if (!dragging) return;
+      const now = performance.now();
       const dx = e.clientX - startX;
+      const stepDx = e.clientX - lastMoveX;
+      const stepDt = Math.max(8, now - lastMoveAt);
       if (Math.abs(dx) > 6) carouselDragged = true;
+      velocity = (stepDx / stepDt) * 0.65 + velocity * 0.35;
+      lastMoveX = e.clientX;
+      lastMoveAt = now;
       offset = wrapOffset(startOffset + dx);
     });
 
     const endDrag = () => {
       if (!dragging) return;
       dragging = false;
+      carousel.classList.remove('is-dragging');
+      if (carouselDragged) {
+        pauseUntil = performance.now() + 2600;
+      }
       setTimeout(() => { carouselDragged = false; }, 50);
     };
     addEventListener('pointerup', endDrag);
     addEventListener('pointercancel', endDrag);
-
-    const stepShore = (dir) => {
-      const cx = carousel.getBoundingClientRect().left + carousel.clientWidth / 2;
-      let currentIdx = shoreCards.indexOf(activeCardEl);
-      if (currentIdx === -1) {
-        let bestDist = Infinity;
-        shoreCards.forEach((card, i) => {
-          const d = Math.abs(card.getBoundingClientRect().left + card.offsetWidth / 2 - cx);
-          if (d < bestDist) {
-            bestDist = d;
-            currentIdx = i;
-          }
-        });
-      }
-      const nextIdx = (currentIdx + dir + shoreCards.length) % shoreCards.length;
-      const target = shoreCards[nextIdx];
-      target.classList.remove('is-active');
-      setActiveShore(target);
-    };
-
-    if (prevBtn) prevBtn.addEventListener('click', () => stepShore(-1));
-    if (nextBtn) nextBtn.addEventListener('click', () => stepShore(1));
   }
 
   shoreCards.forEach((card) => {

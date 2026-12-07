@@ -420,40 +420,21 @@ p + p { margin-top: 0.9em; }
   margin-top: 0.9rem;
 }
 
-.shore-controls {
-  display: flex;
-  align-items: center;
-  gap: 0.65rem;
-}
-
-.shore-ctrl {
-  width: 3rem;
-  height: 3rem;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--surface);
-  color: var(--ink);
-  border-radius: 14px;
-  font-size: var(--step-lead);
-  transition: background-color var(--t-hover) ease, color var(--t-hover) ease, transform var(--t-press) var(--ease-out);
-}
-
-.shore-ctrl:active {
-  transform: scale(0.95);
-}
-
-@media (hover: hover) and (pointer: fine) {
-  .shore-ctrl:hover {
-    background: var(--field-plum);
-    color: var(--field-plum-ink);
-    transform: translateY(-2px);
-  }
-}
-
 .shore-carousel {
   padding: 1.25rem 0 1.5rem;
   overflow: clip;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: grab;
+}
+
+.shore-carousel.is-dragging {
+  cursor: grabbing;
+}
+
+.shore-card__img {
+  -webkit-user-drag: none;
 }
 
 .shore-track {
