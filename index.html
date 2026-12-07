@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#3B1536">
+  <title>Velvet Tide — Intimate Beach &amp; River Events in Udupi</title>
+  <meta name="description"
+    content="Private proposals, candlelight dinners, and plum-and-rose floral decor across Udupi’s beaches and coastal rivers.">
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=sentient@300,400,401,500&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header class="site-nav">
+    <a class="site-nav__brand link" href="#top">Velvet Tide · Udupi</a>
+    <nav aria-label="Primary">
+      <ul class="site-nav__links">
+        <li><a class="link" href="#shores">Shores</a></li>
+        <li><a class="link" href="#setups">Occasions</a></li>
+        <li><a class="link" href="#gallery">Gallery</a></li>
+        <li><a class="link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="site-nav__toggle" id="menu-open" type="button" aria-expanded="false"
+      aria-controls="mobile-drawer">Menu</button>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer__top">
+      <span class="site-nav__brand">Velvet Tide · Udupi</span>
+      <button class="mobile-drawer__close" id="menu-close" type="button">Close</button>
+    </div>
+    <nav class="mobile-drawer__nav" aria-label="Mobile">
+      <a href="#shores">Shores</a>
+      <a href="#setups">Occasions</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="mobile-drawer__foot">
+      <a class="button" href="#contact">Plan an evening</a>
+    </div>
+  </div>
+
+  <main id="top">
+    <section class="hero" aria-label="Introduction">
+      <div class="hero__stage" aria-hidden="true">
+        <figure class="hero__slide is-active">
+          <img src="assets/marari-beach-sunset-01.jpg" width="1920" height="1280" fetchpriority="high" decoding="async"
+            alt="Soft magenta and plum twilight sky reflected over gentle coastal waves">
+        </figure>
+        <figure class="hero__slide">
+          <img src="assets/dinner-for-2.jpg" width="1759" height="1173" decoding="async"
+            alt="Candlelit waterfront table set for two beside quiet dusk water">
+        </figure>
+        <figure class="hero__slide">
+          <img src="assets/wedding-beach-makena.jpg" width="1920" height="1339" decoding="async"
+            alt="Coconut palms beside coastal rocks and twilight waves along the shore">
+        </figure>
+      </div>
+      <div class="hero__top-scrim" aria-hidden="true"></div>
+      <div class="hero__scrim" aria-hidden="true"></div>
+
+      <div class="hero__content">
+        <h1 class="hero__title lines">
+          <span class="line"><span data-line style="--i: 0">Velvet Tide</span></span>
+        </h1>
+        <div class="hero__meta">
+          <p class="hero__lead" data-load style="--d: 260ms">Private proposals, candlelight dinners, and floral decor
+            across Udupi’s rivers and beaches.</p>
+          <a class="button" data-load style="--d: 360ms" href="#contact">Plan an evening</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shores wrap" id="shores" aria-labelledby="shores-heading">
+      <div class="shores__top">
+        <div>
+          <h2 class="head" id="shores-heading" data-lines>Places to Celebrate</h2>
+          <p class="shores__lead" data-reveal>Udupi holds quiet backwaters beside dramatic coastal cliffs. Hover a
+            square to preview, or click any place to center and expand its details.</p>
+        </div>
+        <div class="shore-controls" aria-label="Carousel controls">
+          <button class="shore-ctrl" type="button" id="shore-prev" aria-label="Previous location">←</button>
+          <button class="shore-ctrl" type="button" id="shore-next" aria-label="Next location">→</button>
+        </div>
+      </div>
+
+      <div class="shore-carousel" id="shore-carousel" role="region" aria-label="Udupi locations carousel">
+        <div class="shore-track" id="shore-track">
+          <article class="shore-card" role="button" tabindex="0" data-shore="kaup" aria-expanded="false">
+            <img class="shore-card__img" src="assets/kaup-beach-udupi-karnataka-10.jpg" width="1920" height="1434"
+              decoding="async" alt="Dusk surf beside coastal rocks at Kaup beach">
+            <span class="shore-card__scrim" aria-hidden="true"></span>
+            <div class="shore-card__body">
+              <h3 class="shore-card__name">Kaup Lighthouse Cove</h3>
+              <p class="shore-card__meta nums">Kaup, Udupi · From ₹11,500</p>
+              <div class="shore-card__extra">
+                <div class="shore-card__links">
+                  <a class="link-plain shore-reserve" href="#contact" data-shore-name="Kaup Lighthouse Cove">Reserve
+                    this shore</a>
+                  <a class="link-plain"
+                    href="https://www.google.com/maps/search/?api=1&query=Kaup+Beach+Lighthouse+Udupi" target="_blank"
+                    rel="noopener">Location map</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="shore-card" role="button" tabindex="0" data-shore="swarna" aria-expanded="false">
+            <img class="shore-card__img" src="assets/dinner-for-2.jpg" width="1759" height="1173" loading="lazy"
+              decoding="async" alt="Candlelit waterfront table beside calm river water">
+            <span class="shore-card__scrim" aria-hidden="true"></span>
+            <div class="shore-card__body">
+              <h3 class="shore-card__name">Swarna River Bank</h3>
+              <p class="shore-card__meta nums">Kemmannu, Udupi · From ₹9,500</p>
+              <div class="shore-card__extra">
+                <div class="shore-card__links">
+                  <a class="link-plain shore-reserve" href="#contact" data-shore-name="Swarna River Bank">Reserve this
+                    shore</a>
+                  <a class="link-plain"
+                    href="https://www.google.com/maps/search/?api=1&query=Kemmannu+Swarna+River+Udupi" target="_blank"
+                    rel="noopener">Location map</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="shore-card" role="button" tabindex="0" data-shore="delta" aria-expanded="false">
+            <img class="shore-card__img" src="assets/wedding-beach-makena.jpg" width="1920" height="1339" loading="lazy"
+              decoding="async" alt="Palm-framed coastal cove at Kodi Bengre sunset">
+            <span class="shore-card__scrim" aria-hidden="true"></span>
+            <div class="shore-card__body">
+              <h3 class="shore-card__name">Kodi Bengre Delta</h3>
+              <p class="shore-card__meta nums">Delta Point, Udupi · From ₹14,500</p>
+              <div class="shore-card__extra">
+                <div class="shore-card__links">
+                  <a class="link-plain shore-reserve" href="#contact" data-shore-name="Kodi Bengre Delta">Reserve this
+                    shore</a>
+                  <a class="link-plain"
+                    href="https://www.google.com/maps/search/?api=1&query=Kodi+Bengre+Delta+Beach+Udupi" target="_blank"
+                    rel="noopener">Location map</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="shore-card" role="button" tabindex="0" data-shore="malpe" aria-expanded="false">
+            <img class="shore-card__img" src="assets/malpe-beach-2.jpg" width="1920" height="1438" decoding="async"
+              alt="Coastal palms and calm waters near Malpe beach">
+            <span class="shore-card__scrim" aria-hidden="true"></span>
+            <div class="shore-card__body">
+              <h3 class="shore-card__name">Malpe Sunset Cabana</h3>
+              <p class="shore-card__meta nums">Malpe, Udupi · From ₹8,500</p>
+              <div class="shore-card__extra">
+                <div class="shore-card__links">
+                  <a class="link-plain shore-reserve" href="#contact" data-shore-name="Malpe Sunset Cabana">Reserve this
+                    shore</a>
+                  <a class="link-plain" href="https://www.google.com/maps/search/?api=1&query=Malpe+Beach+Udupi"
+                    target="_blank" rel="noopener">Location map</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="shore-card" role="button" tabindex="-1" data-shore="kaup" aria-hidden="true">
+            <img class="shore-card__img" src="assets/kaup-beach-udupi-karnataka-10.jpg" width="1920" height="1434"
+              loading="lazy" decoding="async" alt="">
+            <span class="shore-card__scrim" aria-hidden="true"></span>
+            <div class="shore-card__body">
+              <span class="shore-card__name">Kaup Lighthouse Cove</span>
+              <p class="shore-card__meta nums">Kaup, Udupi · From ₹11,500</p>
+              <div class="shore-card__extra">
+                <div class="shore-card__links">
+                  <a class="link-plain shore-reserve" href="#contact" data-shore-name="Kaup Lighthouse Cove"
+                    tabindex="-1">Reserve this shore</a>
+                  <a class="link-plain"
+                    href="https://www.google.com/maps/search/?api=1&query=Kaup+Beach+Lighthouse+Udupi" target="_blank"
+                    rel="noopener" tabindex="-1">Location map</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="shore-card" role="button" tabindex="-1" data-shore="swarna" aria-hidden="true">
+            <img class="shore-card__img" src="assets/dinner-for-2.jpg" width="1759" height="1173" loading="lazy"
+              decoding="async" alt="">
+            <span class="shore-card__scrim" aria-hidden="true"></span>
+            <div class="shore-card__body">
+              <span class="shore-card__name">Swarna River Bank</span>
+              <p class="shore-card__meta nums">Kemmannu, Udupi · From ₹9,500</p>
+              <div class="shore-card__extra">
+                <div class="shore-card__links">
+                  <a class="link-plain shore-reserve" href="#contact" data-shore-name="Swarna River Bank"
+                    tabindex="-1">Reserve this shore</a>
+                  <a class="link-plain"
+                    href="https://www.google.com/maps/search/?api=1&query=Kemmannu+Swarna+River+Udupi" target="_blank"
+                    rel="noopener" tabindex="-1">Location map</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="shore-card" role="button" tabindex="-1" data-shore="delta" aria-hidden="true">
+            <img class="shore-card__img" src="assets/wedding-beach-makena.jpg" width="1920" height="1339" loading="lazy"
+              decoding="async" alt="">
+            <span class="shore-card__scrim" aria-hidden="true"></span>
+            <div class="shore-card__body">
+              <span class="shore-card__name">Kodi Bengre Delta</span>
+              <p class="shore-card__meta nums">Delta Point, Udupi · From ₹14,500</p>
+              <div class="shore-card__extra">
+                <div class="shore-card__links">
+                  <a class="link-plain shore-reserve" href="#contact" data-shore-name="Kodi Bengre Delta"
+                    tabindex="-1">Reserve this shore</a>
+                  <a class="link-plain"
+                    href="https://www.google.com/maps/search/?api=1&query=Kodi+Bengre+Delta+Beach+Udupi" target="_blank"
+                    rel="noopener" tabindex="-1">Location map</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="shore-card" role="button" tabindex="-1" data-shore="malpe" aria-hidden="true">
+            <img class="shore-card__img" src="assets/malpe-beach-2.jpg" width="1920" height="1438" loading="lazy"
+              decoding="async" alt="">
+            <span class="shore-card__scrim" aria-hidden="true"></span>
+            <div class="shore-card__body">
+              <span class="shore-card__name">Malpe Sunset Cabana</span>
+              <p class="shore-card__meta nums">Malpe, Udupi · From ₹8,500</p>
+              <div class="shore-card__extra">
+                <div class="shore-card__links">
+                  <a class="link-plain shore-reserve" href="#contact" data-shore-name="Malpe Sunset Cabana"
+                    tabindex="-1">Reserve this shore</a>
+                  <a class="link-plain" href="https://www.google.com/maps/search/?api=1&query=Malpe+Beach+Udupi"
+                    target="_blank" rel="noopener" tabindex="-1">Location map</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section setups wrap" id="setups" aria-labelledby="setups-heading">
+      <div class="setups__head">
+        <h2 class="head" id="setups-heading" data-lines>Occasions</h2>
+        <p class="setups__sub" data-reveal>Every evening is shaped around your occasion—from intimate candlelight
+          dinners to surprise river-delta proposals. Tap or hover any concept below.</p>
+      </div>
+
+      <div class="concepts">
+        <div class="concept-list" role="tablist" aria-label="Event concepts">
+          <button class="concept-btn is-active" type="button" role="tab" aria-selected="true" data-concept="0"
+            data-setup="Candlelight Dinner">
+            <img class="concept-btn__thumb" src="assets/table-decorated-with-candles-clothes-and-flowers.jpg"
+              width="1920" height="2876" loading="lazy" decoding="async" alt="">
+            <span class="concept-btn__text">
+              <span class="concept-btn__name">Candlelight Dinner</span>
+              <span class="concept-btn__rate nums">From ₹9,500</span>
+            </span>
+          </button>
+
+          <button class="concept-btn" type="button" role="tab" aria-selected="false" data-concept="1"
+            data-setup="Pre-Wedding Shoot">
+            <img class="concept-btn__thumb" src="assets/sweet-embrace.jpg" width="1920" height="1280" loading="lazy"
+              decoding="async" alt="">
+            <span class="concept-btn__text">
+              <span class="concept-btn__name">Pre-Wedding Shoot</span>
+              <span class="concept-btn__rate nums">From ₹12,000</span>
+            </span>
+          </button>
+
+          <button class="concept-btn" type="button" role="tab" aria-selected="false" data-concept="2"
+            data-setup="Propose">
+            <img class="concept-btn__thumb" src="assets/beach-proposal-in-fort-lauderdale-florida-1.jpg" width="1920"
+              height="1280" loading="lazy" decoding="async" alt="">
+            <span class="concept-btn__text">
+              <span class="concept-btn__name">Propose</span>
+              <span class="concept-btn__rate nums">From ₹11,500</span>
+            </span>
+          </button>
+
+          <button class="concept-btn" type="button" role="tab" aria-selected="false" data-concept="3"
+            data-setup="Personal">
+            <img class="concept-btn__thumb" src="assets/pink-paperflowers-bougainvillea-glabra.jpg" width="1920"
+              height="1440" loading="lazy" decoding="async" alt="">
+            <span class="concept-btn__text">
+              <span class="concept-btn__name">Personal</span>
+              <span class="concept-btn__rate nums">From ₹7,500</span>
+            </span>
+          </button>
+
+          <button class="concept-btn" type="button" role="tab" aria-selected="false" data-concept="4"
+            data-setup="Surprises">
+            <img class="concept-btn__thumb" src="assets/surprise-heart-proposal.svg" width="1200" height="900"
+              loading="lazy" decoding="async" alt="">
+            <span class="concept-btn__text">
+              <span class="concept-btn__name">Surprises</span>
+              <span class="concept-btn__rate nums">From ₹15,500</span>
+            </span>
+          </button>
+
+          <button class="concept-btn" type="button" role="tab" aria-selected="false" data-concept="5"
+            data-setup="Floating Boat Proposal">
+            <img class="concept-btn__thumb" src="assets/abends-am-see.jpg" width="1920" height="1280" loading="lazy"
+              decoding="async" alt="">
+            <span class="concept-btn__text">
+              <span class="concept-btn__name">Floating Boat Proposal</span>
+              <span class="concept-btn__rate nums">From ₹13,500</span>
+            </span>
+          </button>
+
+          <button class="concept-btn" type="button" role="tab" aria-selected="false" data-concept="6"
+            data-setup="River Delta Proposal">
+            <img class="concept-btn__thumb" src="assets/wedding-beach-makena.jpg" width="1920" height="1339"
+              loading="lazy" decoding="async" alt="">
+            <span class="concept-btn__text">
+              <span class="concept-btn__name">River Delta Proposal</span>
+              <span class="concept-btn__rate nums">From ₹14,500</span>
+            </span>
+          </button>
+
+          <button class="concept-btn" type="button" role="tab" aria-selected="false" data-concept="7"
+            data-setup="Birthday">
+            <img class="concept-btn__thumb" src="assets/italy-birthday-cake.jpg" width="1920" height="1306"
+              loading="lazy" decoding="async" alt="">
+            <span class="concept-btn__text">
+              <span class="concept-btn__name">Birthday</span>
+              <span class="concept-btn__rate nums">From ₹8,500</span>
+            </span>
+          </button>
+        </div>
+
+        <div class="concept-stage" id="concept-stage" aria-live="polite">
+          <article class="concept-slide is-active" data-concept="0">
+            <img class="concept-slide__img" src="assets/table-decorated-with-candles-clothes-and-flowers.jpg"
+              width="1920" height="2876" decoding="async"
+              alt="Blush pink silk runner with brass taper candles and fresh roses">
+            <div class="concept-slide__scrim" aria-hidden="true"></div>
+            <div class="concept-slide__body">
+              <h3 class="concept-slide__title">Candlelight Dinner</h3>
+              <p class="concept-slide__desc">Low timber table, mauve linen runner, brass tapers, and three-course
+                coastal dining for two.</p>
+              <a class="link-plain concept-plan" href="#contact" data-setup="Candlelight Dinner">Plan this concept</a>
+            </div>
+          </article>
+
+          <article class="concept-slide" data-concept="1" aria-hidden="true">
+            <img class="concept-slide__img" src="assets/sweet-embrace.jpg" width="1920" height="1280" decoding="async"
+              alt="Couple styled for a golden-hour pre-wedding shoot beneath arching trees">
+            <div class="concept-slide__scrim" aria-hidden="true"></div>
+            <div class="concept-slide__body">
+              <h3 class="concept-slide__title">Pre-Wedding Shoot</h3>
+              <p class="concept-slide__desc">Styled coastal arches, plum-and-pink florals, and golden-hour shoreline
+                props timed to sunset.</p>
+              <a class="link-plain concept-plan" href="#contact" data-setup="Pre-Wedding Shoot">Plan this concept</a>
+            </div>
+          </article>
+
+          <article class="concept-slide" data-concept="2" aria-hidden="true">
+            <img class="concept-slide__img" src="assets/beach-proposal-in-fort-lauderdale-florida-1.jpg" width="1920"
+              height="1280" decoding="async"
+              alt="Couple seated on coastal sand during a private shoreline beach proposal">
+            <div class="concept-slide__scrim" aria-hidden="true"></div>
+            <div class="concept-slide__body">
+              <h3 class="concept-slide__title">Propose</h3>
+              <p class="concept-slide__desc">Private shoreline cushions, floral basket, candle path, and concealed
+                photographer cues.</p>
+              <a class="link-plain concept-plan" href="#contact" data-setup="Propose">Plan this concept</a>
+            </div>
+          </article>
+
+          <article class="concept-slide" data-concept="3" aria-hidden="true">
+            <img class="concept-slide__img" src="assets/pink-paperflowers-bougainvillea-glabra.jpg" width="1920"
+              height="1440" decoding="async"
+              alt="Vibrant pink bougainvillea blossoms beside water for personal celebrations">
+            <div class="concept-slide__scrim" aria-hidden="true"></div>
+            <div class="concept-slide__body">
+              <h3 class="concept-slide__title">Personal</h3>
+              <p class="concept-slide__desc">Birthdays, anniversaries, and close-circle dinners dressed in bougainvillea
+                and warm light.</p>
+              <a class="link-plain concept-plan" href="#contact" data-setup="Personal">Plan this concept</a>
+            </div>
+          </article>
+
+          <article class="concept-slide" data-concept="4" aria-hidden="true">
+            <img class="concept-slide__img" src="assets/surprise-heart-proposal.svg" width="1200" height="900"
+              decoding="async"
+              alt="Will You Marry Me illuminated inside a red rose heart arch with candles along a twilight beach">
+            <div class="concept-slide__scrim" aria-hidden="true"></div>
+            <div class="concept-slide__body">
+              <h3 class="concept-slide__title">Surprises</h3>
+              <p class="concept-slide__desc">Custom red-rose heart arch with glowing “Will you marry me?” decor and
+                rose-petal candle aisle.</p>
+              <a class="link-plain concept-plan" href="#contact" data-setup="Surprises">Plan this concept</a>
+            </div>
+          </article>
+
+          <article class="concept-slide" data-concept="5" aria-hidden="true">
+            <img class="concept-slide__img" src="assets/abends-am-see.jpg" width="1920" height="1280" decoding="async"
+              alt="Wooden boat moored beside a timber jetty under twilight pink clouds">
+            <div class="concept-slide__scrim" aria-hidden="true"></div>
+            <div class="concept-slide__body">
+              <h3 class="concept-slide__title">Floating Boat Proposal</h3>
+              <p class="concept-slide__desc">Calm backwater boat styled with lantern garlands, velvet seating, and
+                floating pink petals.</p>
+              <a class="link-plain concept-plan" href="#contact" data-setup="Floating Boat Proposal">Plan this
+                concept</a>
+            </div>
+          </article>
+
+          <article class="concept-slide" data-concept="6" aria-hidden="true">
+            <img class="concept-slide__img" src="assets/wedding-beach-makena.jpg" width="1920" height="1339"
+              decoding="async" alt="Palms and rocky shoreline where river waters meet twilight surf">
+            <div class="concept-slide__scrim" aria-hidden="true"></div>
+            <div class="concept-slide__body">
+              <h3 class="concept-slide__title">River Delta Proposal</h3>
+              <p class="concept-slide__desc">Set where the Swarna meets the sea—floral moon-gate arch and 36
+                glass-shielded candles.</p>
+              <a class="link-plain concept-plan" href="#contact" data-setup="River Delta Proposal">Plan this concept</a>
+            </div>
+          </article>
+
+          <article class="concept-slide" data-concept="7" aria-hidden="true">
+            <img class="concept-slide__img" src="assets/italy-birthday-cake.jpg" width="1920" height="1306"
+              decoding="async"
+              alt="Celebration cake illuminated by glowing birthday candles on a deep rose table cloth">
+            <div class="concept-slide__scrim" aria-hidden="true"></div>
+            <div class="concept-slide__body">
+              <h3 class="concept-slide__title">Birthday</h3>
+              <p class="concept-slide__desc">Candlelit cake table, fairy-light canopy, and fresh pink florals for
+                intimate milestone evenings.</p>
+              <a class="link-plain concept-plan" href="#contact" data-setup="Birthday">Plan this concept</a>
+            </div>
+          </article>
+
+          <div class="concept-stage__controls">
+            <span class="concept-stage__count nums" id="concept-count">1 of 8</span>
+            <div class="concept-stage__btns">
+              <button class="concept-stage__btn" type="button" id="concept-prev"
+                aria-label="Previous concept">←</button>
+              <button class="concept-stage__btn" type="button" id="concept-next" aria-label="Next concept">→</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery wrap" id="gallery" aria-labelledby="gallery-heading">
+      <div class="gallery__stage">
+        <div class="gallery__center" data-reveal>
+          <h2 class="head" id="gallery-heading">Dusk along the coast</h2>
+          <p class="muted">Real tides, backwaters across Udupi.</p>
+          <!-- <a class="link-plain" href="#contact">Request a date</a> -->
+        </div>
+
+        <figure class="gallery__tile gallery__tile--1" data-reveal>
+          <img src="assets/malpe-beach-2.jpg" width="1920" height="1438" loading="lazy" decoding="async"
+            alt="Fishing boats gliding past palm-lined coastal waters at Malpe">
+        </figure>
+
+        <figure class="gallery__tile gallery__tile--2" data-reveal style="--delay: 70ms">
+          <img src="assets/kaup-beach-udupi-karnataka-10.jpg" width="1920" height="1434" loading="lazy" decoding="async"
+            alt="Twilight waves rolling onto wet sand beside dark coastal rock at Kaup">
+        </figure>
+
+        <figure class="gallery__tile gallery__tile--3" data-reveal style="--delay: 100ms">
+          <img src="assets/pink-paperflowers-bougainvillea-glabra.jpg" width="1920" height="1440" loading="lazy"
+            decoding="async" alt="Pink bougainvillea flowers blooming in bright coastal light">
+        </figure>
+
+        <figure class="gallery__tile gallery__tile--4" data-reveal style="--delay: 130ms">
+          <img src="assets/kerala-backwaters-near-nedumudy-4.jpg" width="1920" height="1280" loading="lazy"
+            decoding="async" alt="Wooden boat crossing quiet palm-fringed coastal river backwaters">
+        </figure>
+
+        <figure class="gallery__tile gallery__tile--5" data-reveal style="--delay: 160ms">
+          <img src="assets/kaup-beach-2.jpg" width="1920" height="2560" loading="lazy" decoding="async"
+            alt="Kaup Lighthouse rising above coastal granite rocks and sandy beach">
+        </figure>
+
+        <figure class="gallery__tile gallery__tile--6" data-reveal style="--delay: 190ms">
+          <img src="assets/wedding-beach-makena.jpg" width="1920" height="1339" loading="lazy" decoding="async"
+            alt="Warm sunset glow over a palm-lined rocky ocean cove">
+        </figure>
+      </div>
+    </section>
+
+    <!-- <section class="section faq wrap" id="faq" aria-labelledby="faq-heading">
+      <div class="faq__grid">
+        <div>
+          <h2 class="head" id="faq-heading" data-lines>Before your evening</h2> -->
+
+    <!-- <div class="faq__facts">
+            <p>Service area: Malpe, Kaup, Kodi Bengre &amp; Kemmannu</p>
+            <p class="nums">Evening hours: 5:30 PM – 10:30 PM daily</p>
+            <p>Booking lead time: 48 hours for river decks, 5 days for full arches</p>
+          </div> -->
+
+    <!-- <div class="faq__list">
+            <details class="faq-item" open>
+              <summary>What happens if coastal rain or strong wind arrives? <span class="faq-item__icon" aria-hidden="true"></span></summary>
+              <p class="faq-item__answer">Every beach and riverbank booking includes a standby covered courtyard near Malpe or Kemmannu at no extra setup charge, plus weighted glass hurricanes for all candles.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary>How do you keep a surprise proposal secret? <span class="faq-item__icon" aria-hidden="true"></span></summary>
+              <p class="faq-item__answer">We share a pinned walking landmark rather than an event sign, greet you as casual resort staff if needed, and keep your photographer discreetly tucked back until the moment.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Can we bring our own cake, playlist, or flowers? <span class="faq-item__icon" aria-hidden="true"></span></summary>
+              <p class="faq-item__answer">Yes. We chill and plate any cake you bring, connect your phone to our warm acoustic speaker, and blend custom purple-pink stems on request.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Is the setup suitable for birthdays or small anniversaries? <span class="faq-item__icon" aria-hidden="true"></span></summary>
+              <p class="faq-item__answer">Yes. Alongside proposals for two, our Malpe cabana and Swarna River deck comfortably seat 4 to 12 close friends or family.</p>
+            </details>
+          </div> -->
+
+    <!-- <div class="faq__cta-row">
+            <a class="button" href="#contact">Check your date</a>
+            <a class="link-plain" href="#shores">Compare Udupi shores</a>
+          </div>
+        </div> -->
+
+    <!-- <div class="faq__media" data-reveal>
+          <img class="faq__tall" src="assets/kaup-beach-2.jpg" width="1920" height="2560" loading="lazy" decoding="async" alt="Kaup Lighthouse standing above coastal rocks and wide sandy shore in Udupi">
+          <img class="faq__inset" src="assets/table-decorated-with-candles-clothes-and-flowers.jpg" width="1920" height="2876" loading="lazy" decoding="async" alt="Close view of blush fabric runner, brass taper candles, and pink flowers">
+        </div>
+      </div>
+    </section> -->
+
+    <!-- <div class="strip-band" aria-hidden="true">
+      <img src="assets/marari-beach-sunset-01.jpg" width="1920" height="1280" loading="lazy" decoding="async" alt="">
+      <img src="assets/pink-paperflowers-bougainvillea-glabra.jpg" width="1920" height="1440" loading="lazy" decoding="async" alt="">
+      <img src="assets/dinner-for-2.jpg" width="1759" height="1173" loading="lazy" decoding="async" alt="">
+    </div> -->
+  </main>
+
+  <footer class="site-footer wrap" id="contact">
+    <div class="footer__top">
+      <!-- <div class="footer__notes"> -->
+      <!-- <span>Velvet Tide· Near Malpe Sea Walk, Udupi 576108</span> -->
+      <!-- <span class="nums">5:30 PM – 10:30 PM · By appointment</span> -->
+      <!-- </div> -->
+      <a class="link" href="#top">Back to top</a>
+    </div>
+
+    <div class="footer__main">
+      <div>
+        <h2 class="head" data-lines>Plan an evening</h2>
+        <form class="planner-form" id="planner-form">
+          <div class="planner-form__row">
+            <div class="planner-field">
+              <label for="planner-name">Your name</label>
+              <input id="planner-name" name="name" type="text" placeholder="Ananya Rao" required>
+            </div>
+            <div class="planner-field">
+              <label for="planner-date">Preferred date</label>
+              <input id="planner-date" name="date" type="date">
+            </div>
+          </div>
+
+          <div class="planner-form__row">
+            <div class="planner-field">
+              <label for="planner-shore">Udupi shore</label>
+              <select id="planner-shore" name="shore">
+                <option value="Kaup Lighthouse Cove">Kaup Lighthouse Cove</option>
+                <option value="Swarna River Bank">Swarna River Bank</option>
+                <option value="Kodi Bengre Delta">Kodi Bengre Delta</option>
+                <option value="Malpe Sunset Cabana">Malpe Sunset Cabana</option>
+              </select>
+            </div>
+            <div class="planner-field">
+              <label for="planner-setup">Setup style</label>
+              <select id="planner-setup" name="setup">
+                <option value="Candlelight Dinner">Candlelight Dinner (From ₹9,500)</option>
+                <option value="Pre-Wedding Shoot">Pre-Wedding Shoot (From ₹12,000)</option>
+                <option value="Propose">Propose (From ₹11,500)</option>
+                <option value="Personal">Personal Celebration (From ₹7,500)</option>
+                <option value="Surprises">Surprises · Red Heart Decor (From ₹15,500)</option>
+                <option value="Floating Boat Proposal">Floating Boat Proposal (From ₹13,500)</option>
+                <option value="River Delta Proposal">River Delta Proposal (From ₹14,500)</option>
+                <option value="Birthday">Birthday (From ₹8,500)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="planner-field">
+            <label for="planner-notes">Occasion note</label>
+            <textarea id="planner-notes" name="notes" rows="2"
+              placeholder="Surprise proposal for 2, extra orchids and acoustic song cue"></textarea>
+          </div>
+
+          <div>
+            <button class="button" type="submit">Prepare enquiry</button>
+          </div>
+
+          <div class="planner-status" id="planner-status" hidden aria-live="polite"></div>
+        </form>
+      </div>
+
+      <div class="footer__contact">
+        <!-- <p class="lead">Message our Udupi planners directly on WhatsApp.</p> -->
+        <div>
+          <a class="button" href="https://wa.me/917353102018" target="_blank" rel="noopener">Open WhatsApp</a>
+        </div>
+        <div class="footer__details">
+          <p class="nums">WhatsApp support 10 AM – 8 PM daily</p>
+          <p>Serving Kaup, Malpe, Kodi Bengre, and Kemmannu backwaters across Udupi district.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="footer__bar">
+        <span>Velvet Tide · Udupi, Karnataka</span>
+        <!-- <span>Rivers &amp; Beaches Event Curation · 2026</span> -->
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+
+</html>

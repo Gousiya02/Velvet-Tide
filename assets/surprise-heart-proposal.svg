@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="heart-title heart-desc">
+  <title id="heart-title">Will You Marry Me in Red Heart Decor</title>
+  <desc id="heart-desc">Twilight beach surprise proposal installation featuring a luminous red rose heart arch with glowing Will You Marry Me lettering, glass-shielded candles, and a rose-petal aisle.</desc>
+  <defs>
+    <radialGradient id="skyGlow" cx="50%" cy="44%" r="62%">
+      <stop offset="0%" stop-color="#6A224D"/>
+      <stop offset="55%" stop-color="#351130"/>
+      <stop offset="100%" stop-color="#190717"/>
+    </radialGradient>
+    <radialGradient id="heartAura" cx="50%" cy="45%" r="36%">
+      <stop offset="0%" stop-color="#E63956" stop-opacity="0.45"/>
+      <stop offset="65%" stop-color="#A81E5D" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#190717" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="candleGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFE6A7" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#FF9F68" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#FF9F68" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="seaBand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2B122C"/>
+      <stop offset="100%" stop-color="#1B0A1B"/>
+    </linearGradient>
+    <linearGradient id="sandBand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2C1327"/>
+      <stop offset="100%" stop-color="#1A0817"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#skyGlow)"/>
+  <circle cx="600" cy="400" r="390" fill="url(#heartAura)"/>
+
+  <g fill="#160614" opacity="0.72">
+    <path d="M90 610 Q115 470 150 365 Q125 360 95 390 Q118 350 155 348 Q125 322 86 335 Q122 308 164 332 Q178 292 215 304 Q182 325 170 356 Q208 352 228 380 Q190 374 166 378 Q138 480 120 610 Z"/>
+    <path d="M1085 610 Q1058 485 1030 390 Q995 394 974 420 Q996 382 1032 374 Q1002 346 968 360 Q1004 334 1044 358 Q1065 324 1098 338 Q1066 356 1052 384 Q1090 384 1112 414 Q1074 404 1048 404 Q1072 496 1110 610 Z"/>
+  </g>
+
+  <rect x="0" y="555" width="1200" height="95" fill="url(#seaBand)"/>
+  <path d="M0 640 Q220 628 450 642 T920 638 T1200 644 L1200 656 L0 656 Z" fill="#F2BFD8" opacity="0.16"/>
+  <rect x="0" y="646" width="1200" height="254" fill="url(#sandBand)"/>
+
+  <polygon points="495,648 705,648 890,900 310,900" fill="#5D1633" opacity="0.52"/>
+  <g fill="#C92242" opacity="0.88">
+    <ellipse cx="520" cy="705" rx="11" ry="6" transform="rotate(-18 520 705)"/>
+    <ellipse cx="680" cy="712" rx="10" ry="6" transform="rotate(22 680 712)"/>
+    <ellipse cx="472" cy="770" rx="13" ry="7" transform="rotate(14 472 770)"/>
+    <ellipse cx="728" cy="765" rx="12" ry="7" transform="rotate(-24 728 765)"/>
+    <ellipse cx="430" cy="835" rx="14" ry="8" transform="rotate(-12 430 835)"/>
+    <ellipse cx="775" cy="838" rx="14" ry="8" transform="rotate(16 775 838)"/>
+    <ellipse cx="575" cy="740" rx="9" ry="5" transform="rotate(30 575 740)"/>
+    <ellipse cx="635" cy="795" rx="10" ry="6" transform="rotate(-14 635 795)"/>
+    <ellipse cx="545" cy="855" rx="12" ry="7" transform="rotate(10 545 855)"/>
+    <ellipse cx="662" cy="870" rx="11" ry="6" transform="rotate(-28 662 870)"/>
+  </g>
+  <g fill="#E84A6F" opacity="0.72">
+    <ellipse cx="552" cy="690" rx="8" ry="5" transform="rotate(12 552 690)"/>
+    <ellipse cx="644" cy="725" rx="9" ry="5" transform="rotate(-16 644 725)"/>
+    <ellipse cx="510" cy="810" rx="11" ry="6" transform="rotate(25 510 810)"/>
+    <ellipse cx="695" cy="818" rx="10" ry="6" transform="rotate(-8 695 818)"/>
+  </g>
+
+  <path d="M120 120 Q600 205 1080 120" fill="none" stroke="#F7BED8" stroke-opacity="0.35" stroke-width="2"/>
+  <g fill="#FFE4A1">
+    <circle cx="200" cy="134" r="4"/><circle cx="290" cy="149" r="5"/><circle cx="385" cy="159" r="4"/>
+    <circle cx="485" cy="165" r="5"/><circle cx="600" cy="167" r="4"/><circle cx="715" cy="165" r="5"/>
+    <circle cx="815" cy="159" r="4"/><circle cx="910" cy="149" r="5"/><circle cx="1000" cy="134" r="4"/>
+  </g>
+
+  <rect x="572" y="612" width="56" height="44" rx="4" fill="#3B1536"/>
+
+  <path d="M600 622 C430 510 315 410 315 295 C315 210 385 150 468 150 C526 150 574 180 600 225 C626 180 674 150 732 150 C815 150 885 210 885 295 C885 410 770 510 600 622 Z"
+        fill="none" stroke="#6E0F29" stroke-width="64" stroke-linejoin="round"/>
+  <path d="M600 622 C430 510 315 410 315 295 C315 210 385 150 468 150 C526 150 574 180 600 225 C626 180 674 150 732 150 C815 150 885 210 885 295 C885 410 770 510 600 622 Z"
+        fill="none" stroke="#B8193B" stroke-width="46" stroke-linejoin="round"/>
+
+  <g>
+    <circle cx="468" cy="152" r="24" fill="#D11F42"/><circle cx="468" cy="152" r="12" fill="#9E112E"/>
+    <circle cx="412" cy="166" r="22" fill="#E02D53"/><circle cx="364" cy="198" r="24" fill="#B8193B"/>
+    <circle cx="328" cy="248" r="23" fill="#D62449"/><circle cx="316" cy="306" r="24" fill="#E63956"/>
+    <circle cx="332" cy="368" r="23" fill="#C4193B"/><circle cx="372" cy="432" r="24" fill="#D9264B"/>
+    <circle cx="430" cy="492" r="24" fill="#B8193B"/><circle cx="498" cy="548" r="23" fill="#E02D53"/>
+    <circle cx="560" cy="594" r="22" fill="#C4193B"/><circle cx="600" cy="620" r="24" fill="#D9264B"/>
+    <circle cx="526" cy="168" r="22" fill="#E63956"/><circle cx="576" cy="204" r="21" fill="#C4193B"/>
+    <circle cx="600" cy="225" r="23" fill="#E02D53"/><circle cx="624" cy="204" r="21" fill="#C4193B"/>
+    <circle cx="674" cy="168" r="22" fill="#E63956"/><circle cx="732" cy="152" r="24" fill="#D11F42"/>
+    <circle cx="788" cy="166" r="22" fill="#E02D53"/><circle cx="836" cy="198" r="24" fill="#B8193B"/>
+    <circle cx="872" cy="248" r="23" fill="#D62449"/><circle cx="884" cy="306" r="24" fill="#E63956"/>
+    <circle cx="868" cy="368" r="23" fill="#C4193B"/><circle cx="828" cy="432" r="24" fill="#D9264B"/>
+    <circle cx="770" cy="492" r="24" fill="#B8193B"/><circle cx="702" cy="548" r="23" fill="#E02D53"/>
+    <circle cx="640" cy="594" r="22" fill="#C4193B"/>
+  </g>
+  <g fill="#F48FB1" opacity="0.88">
+    <circle cx="438" cy="144" r="10"/><circle cx="338" cy="222" r="10"/><circle cx="316" cy="340" r="9"/>
+    <circle cx="402" cy="466" r="10"/><circle cx="534" cy="574" r="9"/><circle cx="762" cy="144" r="10"/>
+    <circle cx="862" cy="222" r="10"/><circle cx="884" cy="340" r="9"/><circle cx="798" cy="466" r="10"/>
+    <circle cx="666" cy="574" r="9"/>
+  </g>
+  <g fill="#FFE7AD">
+    <circle cx="496" cy="154" r="4"/><circle cx="390" cy="176" r="4"/><circle cx="318" cy="276" r="4"/>
+    <circle cx="350" cy="402" r="4"/><circle cx="464" cy="522" r="4"/><circle cx="600" cy="242" r="4"/>
+    <circle cx="704" cy="154" r="4"/><circle cx="810" cy="176" r="4"/><circle cx="882" cy="276" r="4"/>
+    <circle cx="850" cy="402" r="4"/><circle cx="736" cy="522" r="4"/><circle cx="600" cy="602" r="4"/>
+  </g>
+
+  <g text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" fill="#FFF4F8">
+    <text x="600" y="346" font-size="56" font-style="italic" letter-spacing="1">Will You</text>
+    <text x="600" y="422" font-size="68" font-weight="600" letter-spacing="1.5">Marry Me?</text>
+  </g>
+
+  <g>
+    <circle cx="458" cy="670" r="24" fill="url(#candleGlow)"/>
+    <rect x="448" y="655" width="20" height="34" rx="2" fill="#FFFFFF" fill-opacity="0.16" stroke="#F7BED8" stroke-opacity="0.45"/>
+    <rect x="453" y="667" width="10" height="20" fill="#FFF3D6"/>
+    <ellipse cx="458" cy="663" rx="3" ry="5" fill="#FFCA57"/>
+
+    <circle cx="742" cy="670" r="24" fill="url(#candleGlow)"/>
+    <rect x="732" y="655" width="20" height="34" rx="2" fill="#FFFFFF" fill-opacity="0.16" stroke="#F7BED8" stroke-opacity="0.45"/>
+    <rect x="737" y="667" width="10" height="20" fill="#FFF3D6"/>
+    <ellipse cx="742" cy="663" rx="3" ry="5" fill="#FFCA57"/>
+
+    <circle cx="408" cy="738" r="30" fill="url(#candleGlow)"/>
+    <rect x="396" y="718" width="24" height="44" rx="2" fill="#FFFFFF" fill-opacity="0.18" stroke="#F7BED8" stroke-opacity="0.45"/>
+    <rect x="401" y="734" width="14" height="26" fill="#FFF3D6"/>
+    <ellipse cx="408" cy="728" rx="4" ry="7" fill="#FFCA57"/>
+
+    <circle cx="792" cy="738" r="30" fill="url(#candleGlow)"/>
+    <rect x="780" y="718" width="24" height="44" rx="2" fill="#FFFFFF" fill-opacity="0.18" stroke="#F7BED8" stroke-opacity="0.45"/>
+    <rect x="785" y="734" width="14" height="26" fill="#FFF3D6"/>
+    <ellipse cx="792" cy="728" rx="4" ry="7" fill="#FFCA57"/>
+
+    <circle cx="348" cy="825" r="36" fill="url(#candleGlow)"/>
+    <rect x="333" y="798" width="30" height="54" rx="2" fill="#FFFFFF" fill-opacity="0.18" stroke="#F7BED8" stroke-opacity="0.45"/>
+    <rect x="340" y="818" width="16" height="32" fill="#FFF3D6"/>
+    <ellipse cx="348" cy="810" rx="4" ry="8" fill="#FFCA57"/>
+
+    <circle cx="852" cy="825" r="36" fill="url(#candleGlow)"/>
+    <rect x="837" y="798" width="30" height="54" rx="2" fill="#FFFFFF" fill-opacity="0.18" stroke="#F7BED8" stroke-opacity="0.45"/>
+    <rect x="844" y="818" width="16" height="32" fill="#FFF3D6"/>
+    <ellipse cx="852" cy="810" rx="4" ry="8" fill="#FFCA57"/>
+  </g>
+</svg>
